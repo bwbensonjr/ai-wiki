@@ -13,6 +13,11 @@ from .capture import capture, titled_path
 from .inbox import entries, update, url_for
 from .pages import SCHEMAS, candidates, metadata, validate
 from .storage import atomic, digest, fingerprint, inside, load, save
+from .zotero import Zotero
+from .zotero_queue import (
+    bibliographic_url, bundle_metadata, import_collection, import_index, match_import,
+    reference_for, retained_attachment,
+)
 
 
 class Batch:
@@ -68,12 +73,28 @@ class Batch:
     def next(self):
         for key in self.pending():
             try:
-                url = url_for(key[0])
-                body = capture(self.root, url).relative_to(self.wiki).as_posix()
+                reference = reference_for(key[0])
+                if reference:
+                    citation = bundle_metadata(self.root, reference)
+                    pdf = retained_attachment(self.root, reference, citation)
+                    url = bibliographic_url(citation)
+                    status, existing = match_import(import_index(self.root, ""), reference,
+                                                    citation.get("doi"))
+                    if status == "conflict":
+                        raise ValueError(existing)
+                    if status == "filed":
+                        update(self.queue, key, "x")
+                        continue
+                    source = capture(self.root, reference, local_pdf=pdf, source_url=url, zotero=citation)
+                else:
+                    url = url_for(key[0])
+                    source = capture(self.root, url)
+                body = source.relative_to(self.wiki).as_posix()
                 paper = load((self.wiki / body).with_suffix(".json")).get("paper")
                 if paper:
                     page = inside(self.wiki, paper)
-                    validate(self.wiki, {paper: page.read_text()}, paper, body, url)
+                    validate(self.wiki, {paper: page.read_text()}, paper, body, url,
+                             zotero_item=reference, doi=citation.get("doi") if reference else None)
                     update(self.queue, key, "x")
                     continue
                 work = Path(tempfile.mkdtemp(prefix="entry-", dir=self.state))
@@ -82,6 +103,10 @@ class Batch:
                 base = {p.relative_to(self.wiki).as_posix(): fingerprint(p)
                         for folder in SCHEMAS for p in (self.wiki / folder).glob("*.md")}
                 job = {"ticket": work.name, "key": key, "url": url, "capture": body}
+                if reference:
+                    job.update(source=reference, zotero=citation)
+                    if status == "stub":
+                        job["paper_match"] = existing
                 save(work / "entry.json", {**job, "base": base})
                 return {**job, "stage": str(stage)}
             except (ConversionError, DetectionError, ValueError, RuntimeError, OSError) as error:
@@ -104,13 +129,22 @@ class Batch:
             name = path.relative_to(stage).as_posix()
             if inside(stage, name).is_file():
                 pages[name] = path.read_text()
-        validate(self.wiki, pages, paper, job["capture"], job["url"])
+        zotero = job.get("zotero")
+        if zotero and job.get("paper_match", paper) != paper:
+            raise ValueError(f"Update the matched Paper page {job['paper_match']}")
+        validate(self.wiki, pages, paper, job["capture"], job["url"],
+                 zotero_item=job["source"] if zotero else None,
+                 doi=zotero.get("doi") if zotero else None)
         body = inside(self.wiki, job["capture"])
         record = body.with_suffix(".json")
         provenance = load(record)
         data = body.read_bytes()
-        if provenance["source"] != job["url"] or digest(data) != provenance["sha256"]:
+        if provenance["source"] != job.get("source", job["url"]) or digest(data) != provenance["sha256"]:
             raise ValueError("Capture changed during authorship")
+        if zotero:
+            retained_attachment(self.root, job["source"], zotero)
+            if provenance.get("zotero") != zotero or provenance.get("source_url") != job["url"]:
+                raise ValueError("Zotero provenance changed during authorship")
         title = metadata(pages[paper]).get("title") or Path(paper).stem
         final = titled_path(body.parent, title, current=body)
         if final != body:
@@ -143,6 +177,9 @@ def main():
     parser.add_argument("--root", type=Path, default=Path.cwd())
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("next")
+    importer = commands.add_parser("import-zotero", help="Preview or queue a Zotero collection")
+    importer.add_argument("--collection-key", help="Use this collection key instead of AI Wiki")
+    importer.add_argument("--enqueue", action="store_true", help="Retain PDFs and append to the inbox")
     search = commands.add_parser("matches")
     search.add_argument("folder", choices=SCHEMAS)
     search.add_argument("name")
@@ -158,6 +195,22 @@ def main():
     if args.command == "matches":
         print(json.dumps(candidates(args.root.resolve() / "wiki", args.folder, args.name,
                                     args.doi, args.url, args.author, args.year)))
+        return
+    if args.command == "import-zotero":
+        try:
+            papers = list(Zotero().papers(args.collection_key))
+            root = args.root.resolve()
+            if args.enqueue:
+                batch = Batch(root)
+                with (batch.state / "writer.lock").open("a") as lock:
+                    fcntl.flock(lock, fcntl.LOCK_EX)
+                    batch.recover()
+                    result = import_collection(root, papers, enqueue=True)
+            else:
+                result = import_collection(root, papers)
+        except (ValueError, OSError) as error:
+            parser.exit(1, f"import-zotero: {error}\n")
+        print(json.dumps(result))
         return
     batch = Batch(args.root)
     with (batch.state / "writer.lock").open("a") as lock:

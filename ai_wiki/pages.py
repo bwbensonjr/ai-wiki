@@ -3,6 +3,7 @@ from pathlib import Path
 
 import yaml
 
+from .doi import normalize_doi
 from .storage import inside
 
 SCHEMAS = {
@@ -31,13 +32,15 @@ def normalized(value):
 
 def candidates(wiki, kind, name, doi=None, url=None, author=None, year=None):
     """Return all candidates at the best evidence level, without merging pages."""
+    doi = normalize_doi(doi)
     matches = []
     for page in sorted((wiki / kind).glob("*.md")):
         fields = metadata(page.read_text())
         names = [page.stem, fields.get("title", ""), *fields.get("aliases", [])]
-        if doi and fields.get("doi") and normalized(doi) != normalized(fields["doi"]):
+        page_doi = normalize_doi(fields.get("doi")) or normalize_doi(fields.get("source_url"))
+        if doi and page_doi and doi != page_doi:
             continue
-        if doi and normalized(doi) == normalized(fields.get("doi", "")):
+        if doi and doi == page_doi:
             rank, basis = 0, "DOI"
         elif url and fields.get("source_url") == url:
             rank, basis = 1, "source URL"
@@ -53,7 +56,7 @@ def candidates(wiki, kind, name, doi=None, url=None, author=None, year=None):
     return [item for rank, item in matches if rank == best]
 
 
-def validate(wiki, pages, paper, capture, url):
+def validate(wiki, pages, paper, capture, url, *, zotero_item=None, doi=None):
     if paper not in pages or Path(paper).parent != Path("Papers"):
         raise ValueError("Stage the captured paper under Papers/")
     for name, text in pages.items():
@@ -78,5 +81,11 @@ def validate(wiki, pages, paper, capture, url):
                 raise ValueError(f"{name} has a missing link to {target}")
         if name == paper:
             source_link = "[[" + Path(capture).with_suffix("").as_posix() + "]]"
-            if fields.get("source_url") != url or source_link not in text:
-                raise ValueError("Paper requires its source_url and exact capture link")
+            if source_link not in text:
+                raise ValueError("Paper requires its exact capture link")
+            if fields.get("source_url") != url:
+                raise ValueError("Paper source_url must match the ingestion ticket")
+            if zotero_item and fields.get("zotero_item") != zotero_item:
+                raise ValueError("Paper zotero_item must match the ingestion ticket")
+            if doi and fields.get("doi") != doi:
+                raise ValueError("Paper doi must match the normalized DOI on the ingestion ticket")

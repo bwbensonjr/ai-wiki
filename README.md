@@ -24,9 +24,22 @@ An LLM-managed wiki for ingesting and connecting knowledge from AI papers.
 
 From the repository root, run `uv sync --locked --python 3.13`. The lockfile pins the v0.1.0 release of source-ingest. Local PDF conversion uses Docling. Allow its model downloads on the first run and keep the Hugging Face cache writable (set `HF_HOME` to choose a location). Warm the cache with a sample PDF before running offline. URL-only entries also require network access.
 
+## Queue papers from Zotero
+
+Open Zotero Desktop and enable **Allow other applications on this computer to communicate with Zotero** under **Settings > Advanced**. Add papers with one local PDF attachment each to the `AI Wiki` collection in your personal library.
+
+```sh
+.venv/bin/python -m ai_wiki import-zotero
+.venv/bin/python -m ai_wiki import-zotero --enqueue
+```
+
+The first command previews each paper's outcome. The second copies eligible PDFs and citation metadata into `inbox/zotero/` and adds pending entries to the checklist. Both commands accept `--collection-key KEY` to select another collection or resolve duplicate collection names. Papers already queued or filed are reported, and missing, unreadable, or multiple PDFs are reported per item. Resolve attachment issues in Zotero and re-run the import.
+
+Once the PDFs are queued, run the usual ingestion workflow. Zotero can be closed at that point.
+
 ## File queued papers
 
-Keep one line per source in `inbox/inbox.md`. End the line with its source URL. For a local copy, put the matching PDF basename beside the checklist. For example:
+For a manually queued source, add one line to `inbox/inbox.md` ending with its source URL. For a local copy, put the matching PDF basename beside the checklist. For example:
 
 ```markdown
 - [ ] 1980 AAAI Conference Proceedings - Pathology on Game Trees: A Summary of Results - Dana S. Nau - https://cdn.aaai.org/AAAI/1980/AAAI80-030.pdf

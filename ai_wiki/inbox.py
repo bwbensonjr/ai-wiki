@@ -28,6 +28,12 @@ def url_for(citation):
     return url
 
 
+def replace_queue(path, original, content):
+    if path.read_bytes() != original:
+        raise ValueError("Queue changed during update; retry")
+    atomic(path, content.encode())
+
+
 def update(path, key, status, reason=""):
     original = path.read_bytes()
     lines = original.decode().splitlines(keepends=True)
@@ -43,8 +49,6 @@ def update(path, key, status, reason=""):
             reason = " ".join(reason.split()).replace("--", "-")[:350]
             note = f"{REASON}{reason} -->"
         lines[row] = "".join([match[1], status, match[3], key[0], note, match[5] or ""])
-        if path.read_bytes() != original:
-            raise ValueError("Queue changed during update; retry")
-        atomic(path, "".join(lines).encode())
+        replace_queue(path, original, "".join(lines))
         return
     raise ValueError("Queue entry changed; review the original citation")
