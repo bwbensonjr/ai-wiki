@@ -1,0 +1,9 @@
+{
+  "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-070.pdf",
+  "local_copy": "inbox/AAAI80-070.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "e476613d6c8818ab4a5f959e1d9c559257a5b5f1f7525908ce02f63321ac62af",
+  "paper": "Papers/Design Sketch for a Million-Element NETL Machine.md"
+}

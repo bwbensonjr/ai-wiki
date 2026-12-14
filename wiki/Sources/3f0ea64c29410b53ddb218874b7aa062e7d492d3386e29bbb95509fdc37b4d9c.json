@@ -1,0 +1,9 @@
+{
+  "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-095.pdf",
+  "local_copy": "inbox/AAAI80-095.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "be458b609a948dbc0dcf2c18369232d390d99fc3f2be6c010eaf64b467e71bce",
+  "paper": "Papers/Narrative Text Summarization.md"
+}

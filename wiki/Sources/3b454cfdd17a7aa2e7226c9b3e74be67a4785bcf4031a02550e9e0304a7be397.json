@@ -1,0 +1,9 @@
+{
+  "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-075.pdf",
+  "local_copy": "inbox/AAAI80-075.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "595151968729ce218c6a84e385a45999bbe5b442b3f148a8c1518e545179fc18",
+  "paper": "Papers/Piaget and Artificial Intelligence.md"
+}

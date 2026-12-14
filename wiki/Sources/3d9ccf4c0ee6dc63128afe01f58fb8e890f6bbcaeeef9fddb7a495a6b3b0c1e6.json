@@ -1,0 +1,9 @@
+{
+  "source": "https://cdn.aaai.org/AAAI/1980/AAAI80-006.pdf",
+  "local_copy": "inbox/AAAI80-006.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "7bded45319bf0a564bd1b5b540c3271d952ad2708f68177a36a19c2dc7970996",
+  "paper": "Papers/Information Needed to Label a Scene.md"
+}
