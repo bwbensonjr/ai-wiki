@@ -1,0 +1,9 @@
+[project]
+name = "ai-wiki"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["source-ingest==0.1.0", "pyyaml>=6"]
+
+[tool.uv.sources]
+# v0.1.0
+source-ingest = { git = "https://github.com/bwbensonjr/source-ingest.git", rev = "fdee0fdca9257ee541e4eb4aec845add25f426fc" }
