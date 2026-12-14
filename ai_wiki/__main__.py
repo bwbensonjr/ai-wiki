@@ -3,14 +3,15 @@
 import argparse
 import fcntl
 import json
+import re
 import tempfile
 from pathlib import Path
 
 from source_ingest import ConversionError, DetectionError
 
-from .capture import capture
+from .capture import capture, titled_path
 from .inbox import entries, update, url_for
-from .pages import SCHEMAS, candidates, validate
+from .pages import SCHEMAS, candidates, metadata, validate
 from .storage import atomic, digest, fingerprint, inside, load, save
 
 
@@ -47,10 +48,14 @@ class Batch:
             for name, edit in job["writes"].items():
                 target = inside(self.wiki, name)
                 current = fingerprint(target)
-                if current == edit["before"]:
-                    atomic(target, edit["text"].encode())
-                elif current != edit["after"]:
+                if current == edit["after"]:
+                    continue
+                if current != edit["before"]:
                     raise ValueError(f"Concurrent edit in {name}")
+                if edit["after"] is None:
+                    target.unlink()
+                else:
+                    atomic(target, edit["text"].encode())
             update(self.queue, job["key"], "x")
         except ValueError as error:
             save(self.state / job["ticket"] / "conflict.json", job)
@@ -100,16 +105,34 @@ class Batch:
             if inside(stage, name).is_file():
                 pages[name] = path.read_text()
         validate(self.wiki, pages, paper, job["capture"], job["url"])
-        record = inside(self.wiki, job["capture"]).with_suffix(".json")
+        body = inside(self.wiki, job["capture"])
+        record = body.with_suffix(".json")
         provenance = load(record)
-        if fingerprint(inside(self.wiki, job["capture"])) != provenance["sha256"]:
+        data = body.read_bytes()
+        if provenance["source"] != job["url"] or digest(data) != provenance["sha256"]:
             raise ValueError("Capture changed during authorship")
+        title = metadata(pages[paper]).get("title") or Path(paper).stem
+        final = titled_path(body.parent, title, current=body)
+        if final != body:
+            old_link = "[[Sources/" + body.stem
+            new_link = "[[Sources/" + final.stem
+            pattern = re.escape(old_link) + r"(?=[\]|#])"
+            pages = {name: re.sub(pattern, lambda _: new_link, text) for name, text in pages.items()}
         writes = {name: {"before": job["base"].get(name), "after": digest(text.encode()), "text": text}
                   for name, text in pages.items()}
+        if final != body:
+            writes[final.relative_to(self.wiki).as_posix()] = {
+                "before": None, "after": digest(data), "text": data.decode()
+            }
+            for old in (body, record):
+                writes[old.relative_to(self.wiki).as_posix()] = {
+                    "before": fingerprint(old), "after": None, "text": None
+                }
         provenance["paper"] = paper
         record_text = json.dumps(provenance, indent=2) + "\n"
-        writes[record.relative_to(self.wiki).as_posix()] = {
-            "before": fingerprint(record), "after": digest(record_text.encode()), "text": record_text
+        final_record = final.with_suffix(".json")
+        writes[final_record.relative_to(self.wiki).as_posix()] = {
+            "before": fingerprint(final_record), "after": digest(record_text.encode()), "text": record_text
         }
         save(self.journal, {**job, "paper": paper, "writes": writes})
         self.recover()

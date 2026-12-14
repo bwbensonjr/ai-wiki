@@ -15,7 +15,7 @@ source_url: https://cdn.aaai.org/AAAI/1980/AAAI80-030.pdf
 
 ## Findings
 
-Nau analyzes how increasing the depth of [[Concepts/Minimax search]] affects move quality when a heuristic estimates leaf values. For a class of regular two-player game trees, deeper search makes ties between child values increasingly likely. The chance of choosing a winning move approaches the random-choice baseline. For finite truncations the result concerns searches that stop short of the leaves. See the model in section II and the result in section III of [[Sources/8ef697f3caca113e034ec714321518a82736e9e05f90338ace600ad57bdc5471]].
+Nau analyzes how increasing the depth of [[Concepts/Minimax search]] affects move quality when a heuristic estimates leaf values. For a class of regular two-player game trees, deeper search makes ties between child values increasingly likely. The chance of choosing a winning move approaches the random-choice baseline. For finite truncations the result concerns searches that stop short of the leaves. See the model in section II and the result in section III of [[Sources/Pathology on Game Trees - A Summary of Results]].
 
 ## References
 

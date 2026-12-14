@@ -13,7 +13,7 @@ source_url: https://cdn.aaai.org/AAAI/1980/AAAI80-006.pdf
 
 How many edges of a drawing must an observer inspect to determine its complete labeling? Freuder compares three stages of [[Concepts/Line drawing interpretation|line labeling]] under the assumptions of the Huffman-Clowes blocks world. For the coarse first stage, he bounds the number of lines sufficient to determine the rest by the number of fork and arrow junctions plus the number of components left after separating the graph at T and L junctions. A triangular example attains the bound. The proposed algorithm alternates [[Concepts/Constraint propagation|propagating junction implications]] and probing an unresolved edge in the physical scene.
 
-Source: [[Sources/3d9ccf4c0ee6dc63128afe01f58fb8e890f6bbcaeeef9fddb7a495a6b3b0c1e6]]. Sections II and III, in particular Theorem 3 and the labeling algorithm, pp. 19-20.
+Source: [[Sources/Information Needed to Label a Scene]]. Sections II and III, in particular Theorem 3 and the labeling algorithm, pp. 19-20.
 
 ## Supplied citation
 

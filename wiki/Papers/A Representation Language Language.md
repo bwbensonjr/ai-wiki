@@ -14,7 +14,7 @@ source_url: https://cdn.aaai.org/AAAI/1980/AAAI80-047.pdf
 
 Greiner and Lenat ask how to adapt a [[Concepts/Knowledge Representation|knowledge representation]] language when a feature useful in one domain becomes a limitation in another. Their implemented RLL system represents its own building blocks as units in a [[Concepts/Frame-based representation|frame-based representation]]. A designer can inspect and combine these units to define new slots, change how values are inherited, or attach constraints. The worked examples distinguish the mechanisms already available from the authors' longer-term aim of having the system advise designers about their choices. RLL is also indexed under [[Concepts/Programming Languages]]. At publication, the authors had yet to demonstrate a large collection of distinct languages built with RLL.
 
-Source: [[Sources/ca1215285fdf16f22eacae1cbd7a4136a7ed99f2347a8d6a4910725799b4ca9c]]. Sections 2-5, especially the slot and inheritance examples in sections 4.1 and 4.2.
+Source: [[Sources/A Representation Language Language]]. Sections 2-5, especially the slot and inheritance examples in sections 4.1 and 4.2.
 
 ## Supplied citation
 

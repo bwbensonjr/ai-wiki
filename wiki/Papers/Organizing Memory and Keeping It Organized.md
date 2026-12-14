@@ -13,7 +13,7 @@ source_url: https://cdn.aaai.org/AAAI/1980/AAAI80-093.pdf
 
 Kolodner asks how a growing [[Concepts/Episodic memory|episodic memory]] can keep individual events retrievable. CYRUS groups diplomatic events in [[Concepts/Memory organization packets|memory organization packets]]. A distinctive detail can index one meeting. When another meeting shares it, the system can create a more specific category, record what its members have in common, and index what still distinguishes them. A detail that becomes typical loses its value for retrieving a particular meeting. Examples involving Cyrus Vance show the consequences of this [[Concepts/Knowledge Representation|representation]] for both answering questions and failing to recall an episode.
 
-Source: [[Sources/70d8bbe80129151d0aa840cd8187d8cebf3b483a88e2c3d61e9239a4de60e125]]. See the CYRUS meeting traces, the four indexing cases and 'Implications in Retrieval'.
+Source: [[Sources/Organizing Memory and Keeping It Organized]]. See the CYRUS meeting traces, the four indexing cases and 'Implications in Retrieval'.
 
 ## Supplied citation
 

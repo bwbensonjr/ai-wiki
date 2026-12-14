@@ -58,6 +58,7 @@ class BatchTests(unittest.TestCase):
         local = self.root / "inbox/paper.pdf"
         local.write_bytes(b"original")
         body = capture(self.root, URL)
+        self.assertEqual(body.name, "Example.md")
         self.convert.assert_called_once_with(local, source_url=URL)
         self.assertEqual(local.read_bytes(), b"original")
         self.assertEqual(body.read_text(), self.convert.return_value.markdown)
@@ -65,8 +66,31 @@ class BatchTests(unittest.TestCase):
         capture(self.root, URL)
         self.assertEqual(self.convert.call_count, 1)
         remote = "https://example.org/other.pdf"
-        capture(self.root, remote)
+        other = capture(self.root, remote)
+        self.assertEqual(other.name, "Example (2).md")
+        self.assertEqual(capture(self.root, remote), other)
         self.convert.assert_called_with(remote)
+
+    def test_verified_title_replaces_converter_heading(self):
+        self.convert.return_value.title = "Abstract"
+        job = self.batch.next()
+        pages = self.draft(job)
+        draft = Path(job["stage"]) / PAPER
+        draft.write_text(pages[PAPER].replace("source_url:", "title: \"An Example: Part I\"\nsource_url:")
+                         + "[[Sources/Abstract|full text]]\n")
+        self.batch.finish(job["ticket"], paper=PAPER)
+        body = capture(self.root, URL)
+        self.assertEqual(body.name, "An Example - Part I.md")
+        self.assertEqual(body.read_bytes(), self.convert.return_value.markdown.encode())
+        self.assertFalse((body.parent / "Abstract.json").exists())
+        self.assertFalse((body.parent / "Abstract.md").exists())
+        text = (self.batch.wiki / PAPER).read_text()
+        self.assertIn("[[Sources/An Example - Part I]]", text)
+        self.assertIn("[[Sources/An Example - Part I|full text]]", text)
+        self.batch.queue.write_text(f"- [ ] Same URL - {URL}\n")
+        self.assertEqual(self.batch.next(), {"done": True})
+        self.assertIn("[x]", self.batch.queue.read_text())
+        self.convert.assert_called_once()
 
     def test_unusable_results(self):
         for text in ["", "# Access Denied\nLogin required."]:

@@ -13,7 +13,7 @@ source_url: https://cdn.aaai.org/AAAI/1980/AAAI80-075.pdf
 
 Rosenberg asks how Piaget's [[Concepts/Genetic epistemology|genetic epistemology]] could guide programs that learn to solve problems. Children balancing blocks first rely on a geometric-center rule, then develop a rule for weight distribution to explain exceptions. Coordinating the rules yields a more general theory. Rosenberg proposes that a program could likewise discover regularities through trial and error, test predictions and develop explanations for repeated failures. The paper offers a design argument about [[Concepts/Knowledge Representation|knowledge representation]] drawn from developmental research.
 
-Source: [[Sources/3b454cfdd17a7aa2e7226c9b3e74be67a4785bcf4031a02550e9e0304a7be397]]. See the discussion of schemata, the block-balancing example and the proposed learning sequence (pp. 267-268).
+Source: [[Sources/Piaget and Artificial Intelligence]]. See the discussion of schemata, the block-balancing example and the proposed learning sequence (pp. 267-268).
 
 ## Supplied citation
 
