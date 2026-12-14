@@ -26,6 +26,8 @@ From the repository root, run `uv sync --locked --python 3.13`. The lockfile pin
 
 ## Queue papers from Zotero
 
+Run `$ingest-zotero` in Codex to preview the collection, queue eligible PDFs, and file pending inbox entries in one run.
+
 Open Zotero Desktop and enable **Allow other applications on this computer to communicate with Zotero** under **Settings > Advanced**. Add papers with one local PDF attachment each to the `AI Wiki` collection in your personal library.
 
 ```sh
