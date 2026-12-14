@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/VWQW67HS",
+  "local_copy": "inbox/zotero/8071846/VWQW67HS/46LZDHE2.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "f5e44809c38b3947bc1c8b0268b1e10c817cf9118e143071040bf7358431b440",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "VWQW67HS",
+    "title": "What Is AI, Anyway?",
+    "authors": [
+      "Roger C. Schank"
+    ],
+    "year": 1987,
+    "doi": "10.1609/aimag.v8i4.623",
+    "venue": "AI Magazine",
+    "source_url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/623",
+    "attachment_key": "46LZDHE2",
+    "pdf_sha256": "79950813ffb61a3ac6d6a50b6ced9a79b35dadef8e6807992529ee97dd590ef0",
+    "pdf": "46LZDHE2.pdf"
+  },
+  "source_url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/623",
+  "paper": "Papers/What Is AI, Anyway.md"
+}

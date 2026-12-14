@@ -14,3 +14,5 @@ Topic from the AI Wiki README.
 [[Papers/A Representation Language Language]] describes a frame system whose own language components can be inspected and reconfigured.
 
 [[Papers/Organizing Memory and Keeping It Organized]] uses event categories with generalizations and indices for exceptional or distinctive details.
+
+[[Papers/What Is AI, Anyway]] identifies representation, inference, and indexing as related problems in building programs that use knowledge.

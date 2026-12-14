@@ -7,3 +7,6 @@
 - [x] 1980 AAAI Conference Proceedings - Organizing Memory and Keeping It Organized - Janet L. Kolodner - https://cdn.aaai.org/AAAI/1980/AAAI80-093.pdf
 - [x] 1980 AAAI Conference Proceedings - Narrative Text Summarization - Wendy G. Lehnert - https://cdn.aaai.org/AAAI/1980/AAAI80-095.pdf
 - [x] 1980 AAAI Conference Proceedings - Information Needed to Label a Scene - Eugene C. Freuder - https://cdn.aaai.org/AAAI/1980/AAAI80-006.pdf
+- [x] The Yale Artificial Intelligence Project: A Brief History - zotero:8071846/SRVR45FA
+- [x] What Is AI, Anyway? - zotero:8071846/VWQW67HS
+- [x] Scripts, plans, and knowledge - zotero:8071846/NNRYYZBJ

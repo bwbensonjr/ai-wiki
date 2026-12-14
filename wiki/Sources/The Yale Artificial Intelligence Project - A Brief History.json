@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/SRVR45FA",
+  "local_copy": "inbox/zotero/8071846/SRVR45FA/RJNF24VW.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "0d431420dfcddf919fb03475ad00050030e20f7a373e800daad35404d020db07",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "SRVR45FA",
+    "title": "The Yale Artificial Intelligence Project: A Brief History",
+    "authors": [
+      "Stephen Slade"
+    ],
+    "year": 1987,
+    "doi": "10.1609/aimag.v8i4.624",
+    "venue": "AI Magazine",
+    "source_url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/624",
+    "attachment_key": "RJNF24VW",
+    "pdf_sha256": "d9c39ea318904194121d75653d329688646ad11800cd6df011e975e0681053ea",
+    "pdf": "RJNF24VW.pdf"
+  },
+  "source_url": "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/624",
+  "paper": "Papers/The Yale Artificial Intelligence Project - A Brief History.md"
+}

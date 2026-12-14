@@ -7,3 +7,5 @@ entities:
 G. F. DeJong, Yale Research Report 158, 1979.
 
 Cited in [[Papers/Organizing Memory and Keeping It Organized]].
+
+Also cited in [[Papers/What Is AI, Anyway]] as Yale Technical Report 158.

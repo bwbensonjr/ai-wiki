@@ -1,0 +1,27 @@
+{
+  "source": "zotero:8071846/NNRYYZBJ",
+  "local_copy": "inbox/zotero/8071846/NNRYYZBJ/9CBV3R6Y.pdf",
+  "converter": "docling",
+  "acquired_via": "primary",
+  "fetched_from": null,
+  "sha256": "b603715079cfbb56e7e29fb7933f65141960e61fb7019be75391a0bbc209ac5f",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "NNRYYZBJ",
+    "title": "Scripts, plans, and knowledge",
+    "authors": [
+      "Roger C. Schank",
+      "Robert P. Abelson"
+    ],
+    "year": 1975,
+    "doi": null,
+    "venue": "Proceedings of the 4th international joint conference on Artificial intelligence - Volume 1",
+    "source_url": null,
+    "attachment_key": "9CBV3R6Y",
+    "pdf_sha256": "de8ee2e9e26d2550c4e750f7cee6d13f846ab3721634f1de9ffaffbbe335b670",
+    "pdf": "9CBV3R6Y.pdf"
+  },
+  "source_url": null,
+  "paper": "Papers/Scripts, plans, and knowledge.md"
+}
