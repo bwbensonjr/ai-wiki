@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/D35FWH98",
+  "local_copy": "inbox/zotero/8071846/D35FWH98/GNCJEPHX.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "86e14dc92a882a6ff1f3936a5917d4994161f5df4b07ad434f97c72c3f885c0c",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "D35FWH98",
+    "title": "Automatic Schema Acquisition in a Natural Language Environment",
+    "authors": [
+      "Gerald DeJong"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00410-aaai82-098-automatic-schema-acquisition-in-a-natural-language-environment/",
+    "attachment_key": "GNCJEPHX",
+    "pdf_sha256": "a8080b06b2c3ff9d0d7c5b05f6c8822e1309324acc91b4a9a71099897f82b448",
+    "pdf": "GNCJEPHX.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00410-aaai82-098-automatic-schema-acquisition-in-a-natural-language-environment/",
+  "paper": "Papers/Automatic Schema Acquisition in a Natural Language Environment.md"
+}

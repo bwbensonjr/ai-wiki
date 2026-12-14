@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/AMZNTWDN",
+  "local_copy": "inbox/zotero/8071846/AMZNTWDN/L3J9C7SY.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "196549b823dbe9f49be7adce557849bddd89e54faf35b2437023cf45efd2bdb2",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "AMZNTWDN",
+    "title": "ARGOT: The Rochester Dialogue System",
+    "authors": [
+      "Alan M. Frisch James F. Allen"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00066-aaai82-016-argot-the-rochester-dialogue-system/",
+    "attachment_key": "L3J9C7SY",
+    "pdf_sha256": "a6563b9332641731fca42ea44101f3d250ffaeb67fcbb9359dc02ee9116c4596",
+    "pdf": "L3J9C7SY.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00066-aaai82-016-argot-the-rochester-dialogue-system/",
+  "paper": "Papers/ARGOT - The Rochester Dialogue System.md"
+}

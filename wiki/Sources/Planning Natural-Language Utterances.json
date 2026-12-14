@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/DGY4IANL",
+  "local_copy": "inbox/zotero/8071846/DGY4IANL/4AJDXZ3X.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "9a494c515e944f75f5d1a3573f0c1e068df3d917f0ded0b6cf37234744f1f61e",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "DGY4IANL",
+    "title": "Planning Natural-Language Utterances",
+    "authors": [
+      "Douglas E. Appelt"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00059-aaai82-014-planning-natural-language-utterances/",
+    "attachment_key": "4AJDXZ3X",
+    "pdf_sha256": "85ae6bd684095565c403de22cfa8a18dd5e33337563b5d93b0e1538201e840ba",
+    "pdf": "4AJDXZ3X.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00059-aaai82-014-planning-natural-language-utterances/",
+  "paper": "Papers/Planning Natural-Language Utterances.md"
+}

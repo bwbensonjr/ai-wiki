@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/XJ2Y4M7F",
+  "local_copy": "inbox/zotero/8071846/XJ2Y4M7F/8C6YPPCK.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "933d44ae064b65abef6761a082642508f5189451b66bf78e833d8fe788f33696",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "XJ2Y4M7F",
+    "title": "A General Paradigm for AI Search Procedures",
+    "authors": [
+      "Vipin Kumar Dana S. Nau"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/120-aaai82-029-a-general-paradigm-for-ai-search-procedures/",
+    "attachment_key": "8C6YPPCK",
+    "pdf_sha256": "b0970eeeade632d4463ddfeed72309b6b22a3f80277a143ad3dcfb941a6f14d7",
+    "pdf": "8C6YPPCK.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/120-aaai82-029-a-general-paradigm-for-ai-search-procedures/",
+  "paper": "Papers/A General Paradigm for AI Search Procedures.md"
+}

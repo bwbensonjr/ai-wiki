@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/PHD99FYR",
+  "local_copy": "inbox/zotero/8071846/PHD99FYR/8Y9XBZSR.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "eb9d7dec897b1f9949b019979130a73396a626133e44a5fff93aa9597cee4cdb",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "PHD99FYR",
+    "title": "Heuretics: Theoretical and Experimental Study of Heuristic Rules",
+    "authors": [
+      "Douglas B. Lenat"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00159-aaai82-038-heuretics-theoretical-and-experimental-study-of-heuristic-rules/",
+    "attachment_key": "8Y9XBZSR",
+    "pdf_sha256": "e77e6c2344f9b2fb4b4a291a98d5b3a4cce6cc3683b41bb07fe82a1eb561d909",
+    "pdf": "8Y9XBZSR.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00159-aaai82-038-heuretics-theoretical-and-experimental-study-of-heuristic-rules/",
+  "paper": "Papers/Heuretics - Theoretical and Experimental Study of Heuristic Rules.md"
+}

@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/43LL8B32",
+  "local_copy": "inbox/zotero/8071846/43LL8B32/X8RBDWDG.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "23856d421460e5679b9cee100ccd410e0c83d747cba7e51121c34bbec2b6b5dd",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "43LL8B32",
+    "title": "Reverend Bayes on Inference Engines: A Distributed Hierarchical Approach",
+    "authors": [
+      "Judea Pearl"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00133-aaai82-032-reverend-bayes-on-inference-engines-a-distributed-hierarchical-approach/",
+    "attachment_key": "X8RBDWDG",
+    "pdf_sha256": "8bfd6c94c5263ec0a7a6336c9aa5a6562221e4b7847440a927f7a292ba5bcfe6",
+    "pdf": "X8RBDWDG.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00133-aaai82-032-reverend-bayes-on-inference-engines-a-distributed-hierarchical-approach/",
+  "paper": "Papers/Reverend Bayes on Inference Engines - A Distributed Hierarchical Approach.md"
+}
