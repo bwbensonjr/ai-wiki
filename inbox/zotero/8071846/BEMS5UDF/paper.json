@@ -1,0 +1,16 @@
+{
+  "library": "8071846",
+  "collection_key": "GTLK3UJ8",
+  "item_key": "BEMS5UDF",
+  "title": "A Sufficient Condition for Backtrack-Free Search",
+  "authors": [
+    "Eugene C. Freuder"
+  ],
+  "year": 1982,
+  "doi": "10.1145/322290.322292",
+  "venue": "Journal of the ACM",
+  "source_url": "https://dl.acm.org/doi/10.1145/322290.322292",
+  "attachment_key": "47ELVPYF",
+  "pdf_sha256": "0b31f4f3a7c29fc1c6d516f2661599d7e763a380c88be630cec0c8f17207e4d0",
+  "pdf": "47ELVPYF.pdf"
+}

@@ -18,3 +18,6 @@
 - [x] Multiple Inheritance in Smalltalk-80 - zotero:8071846/YEZ7KH4H
 - [x] Planning Natural-Language Utterances - zotero:8071846/DGY4IANL
 - [x] ARGOT: The Rochester Dialogue System - zotero:8071846/AMZNTWDN
+- [x] Interchangeability preprocessing can improve forward checking search - zotero:8071846/S63W9WH6
+- [x] Partial Constraint Satisfaction - zotero:8071846/TBQ3Z3RD
+- [x] A Sufficient Condition for Backtrack-Free Search - zotero:8071846/BEMS5UDF

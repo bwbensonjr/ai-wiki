@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/BEMS5UDF",
+  "local_copy": "inbox/zotero/8071846/BEMS5UDF/47ELVPYF.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "ea7a5e5ee3591609102b30a622b9d2ae058215a815d3b709aaab83068d183d70",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "BEMS5UDF",
+    "title": "A Sufficient Condition for Backtrack-Free Search",
+    "authors": [
+      "Eugene C. Freuder"
+    ],
+    "year": 1982,
+    "doi": "10.1145/322290.322292",
+    "venue": "Journal of the ACM",
+    "source_url": "https://dl.acm.org/doi/10.1145/322290.322292",
+    "attachment_key": "47ELVPYF",
+    "pdf_sha256": "0b31f4f3a7c29fc1c6d516f2661599d7e763a380c88be630cec0c8f17207e4d0",
+    "pdf": "47ELVPYF.pdf"
+  },
+  "source_url": "https://dl.acm.org/doi/10.1145/322290.322292",
+  "paper": "Papers/A Sufficient Condition for Backtrack-Free Search.md"
+}

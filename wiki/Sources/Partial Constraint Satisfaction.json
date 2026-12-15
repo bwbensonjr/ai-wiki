@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/TBQ3Z3RD",
+  "local_copy": "inbox/zotero/8071846/TBQ3Z3RD/C7WJF3LQ.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "178e4454bf06567dd20be4b55662b6f8bea6df91e531a61aed35725e199996a7",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "TBQ3Z3RD",
+    "title": "Partial Constraint Satisfaction",
+    "authors": [
+      "Eugene C. Freuder"
+    ],
+    "year": 1989,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://ijcai.org/proceedings/1989/44",
+    "attachment_key": "C7WJF3LQ",
+    "pdf_sha256": "221cdd33c34c9a99f7e6f87b1b37a071ed98eca5d82ad9c733386cc463cfe302",
+    "pdf": "C7WJF3LQ.pdf"
+  },
+  "source_url": "https://ijcai.org/proceedings/1989/44",
+  "paper": "Papers/Partial Constraint Satisfaction.md"
+}
