@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/IR7ZFDAU",
+  "local_copy": "inbox/zotero/8071846/IR7ZFDAU/R8UE7CMK.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "3b470baf728f21f8597e8d37ec3da9ad3bce5cf7c7961fdae2d9410548b3b919",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "IR7ZFDAU",
+    "title": "Bayesian Classification",
+    "authors": [
+      "Matthew Self Peter Cheeseman"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00607-aaai88-108-bayesian-classification/",
+    "attachment_key": "R8UE7CMK",
+    "pdf_sha256": "644522f622d7f29cc735b241da8b256eb1d1b1c446ffd5f951e7efb1cb7b89e3",
+    "pdf": "R8UE7CMK.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00607-aaai88-108-bayesian-classification/",
+  "paper": "Papers/Bayesian Classification.md"
+}

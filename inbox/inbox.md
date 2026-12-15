@@ -21,3 +21,7 @@
 - [x] Interchangeability preprocessing can improve forward checking search - zotero:8071846/S63W9WH6
 - [x] Partial Constraint Satisfaction - zotero:8071846/TBQ3Z3RD
 - [x] A Sufficient Condition for Backtrack-Free Search - zotero:8071846/BEMS5UDF
+- [x] An Expert System for Chorale Harmonization - zotero:8071846/IA3HWHW8
+- [x] The Butterfly(TM) Lisp System - zotero:8071846/RAFHMEPU
+- [x] Combining Symbolic Learning Techniques and Statistical Regression Analysis - zotero:8071846/LYUM72EL
+- [x] Bayesian Classification - zotero:8071846/IR7ZFDAU

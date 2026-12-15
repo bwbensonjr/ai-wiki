@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/IA3HWHW8",
+  "local_copy": "inbox/zotero/8071846/IA3HWHW8/V4XYW3DT.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "3c6141ac92e0f7925a90af6901cbc105d6b86e230728eb63e2f3a0049b747d44",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "IA3HWHW8",
+    "title": "An Expert System for Chorale Harmonization",
+    "authors": [
+      "Kemal Ebcioglu"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00784-aaai86-130-an-expert-system-for-chorale-harmonization/",
+    "attachment_key": "V4XYW3DT",
+    "pdf_sha256": "f1ce89ac4ed97b30f1d3992f7793dbee10bf46f4e322803a9b9d388d9ce5e60e",
+    "pdf": "V4XYW3DT.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00784-aaai86-130-an-expert-system-for-chorale-harmonization/",
+  "paper": "Papers/An Expert System for Chorale Harmonization.md"
+}

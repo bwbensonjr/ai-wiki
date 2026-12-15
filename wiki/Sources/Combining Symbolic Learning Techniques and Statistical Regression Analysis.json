@@ -1,0 +1,26 @@
+{
+  "source": "zotero:8071846/LYUM72EL",
+  "local_copy": "inbox/zotero/8071846/LYUM72EL/BA77QETK.pdf",
+  "converter": "docling",
+  "acquired_via": "manual",
+  "fetched_from": null,
+  "sha256": "8951e50fcecd6d4ddf718f6e99d19ff828f9cfd7d9f816c4051b11aa7dabe22f",
+  "zotero": {
+    "library": "8071846",
+    "collection_key": "GTLK3UJ8",
+    "item_key": "LYUM72EL",
+    "title": "Combining Symbolic Learning Techniques and Statistical Regression Analysis",
+    "authors": [
+      "Carlo Berzuini"
+    ],
+    "year": null,
+    "doi": null,
+    "venue": null,
+    "source_url": "https://aaaiprodmenu.wpengine.com/papers/00612-aaai88-109-combining-symbolic-learning-techniques-and-statistical-regression-analysis/",
+    "attachment_key": "BA77QETK",
+    "pdf_sha256": "b8a727287d440e36aa98e906e74cd413266b2915ac6e962b618d72f82d76dc6c",
+    "pdf": "BA77QETK.pdf"
+  },
+  "source_url": "https://aaaiprodmenu.wpengine.com/papers/00612-aaai88-109-combining-symbolic-learning-techniques-and-statistical-regression-analysis/",
+  "paper": "Papers/Combining Symbolic Learning Techniques and Statistical Regression Analysis.md"
+}
